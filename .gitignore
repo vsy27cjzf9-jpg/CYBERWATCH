@@ -1,0 +1,19 @@
+# Donnees brutes volumineuses
+data_raw/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Configuration sensible
+.env
+.env.*
+
+# Fichiers temporaires Excel et Word
+~$*
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store
